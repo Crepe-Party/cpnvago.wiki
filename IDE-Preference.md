@@ -36,9 +36,20 @@ open a terminal:
 
 ### Add extensions (optional)
 
-* GitLens - we can see the author of the line on our code (only works with git project).
+| name    | author     |description|
+|--------:|-----------:|----------:|
+| GitLens |Eric Amodio | we can see the author of the line on our code (only works with git project).|
+| Auto Close Tag | Jun Han |  close automatically your html tag |
+| Auto Rename Tag | Jun Han |  rename automatically the pair tag |
 
 Open the Extensions tab on the left of Code or use key shotcut: CTRL+SHIFT+X.
 On the search bar, write `GitLens` you have can see kind of extensions, click on on the right bottom the install button of GitLens — Git supercharged. 
 
 # Setup IDE for VueJS
+
+| name    | author     |description|
+|--------:|-----------:|----------:|
+| Vue VScode Snippets |sarah.drasner | add commands to create easier the code of vueJS, read the page of the extension for more informations |
+| Vue docs | maksim titiaiev | add docs of vueJS in Code. **Read the settings section of extension to change the langage ru to en**|
+
+
