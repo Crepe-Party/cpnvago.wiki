@@ -1,1 +1,1 @@
-Crêpe-party <div style="text-align: right"> Diogo Vieira, Nicolas Maître, Florian Bergmann, Killian Viquerat</div>
+modify by Diogo Vieira, Nicolas Maître, Florian Bergmann and Killian Viquerat
