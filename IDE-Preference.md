@@ -19,11 +19,13 @@ In additional, PHPStorm is more oriented for php and html. So Visual Code has ex
 To download [Visual Code](https://code.visualstudio.com/download)
 
 ## On Windows
+
 `Download the system version`, this version intalls the IDE for all user, require Administrator privileges, and the user version is only for current user, this setup does not require Administrator privileges to install.
 
 On installer, you can click next to `Select Additional Tasks`and tick all checkbox of Other section.
 
 Visual code are ready to use!
+
 ## On Linux
 
 ### Debian
@@ -34,22 +36,20 @@ Open a terminal:
 open a terminal:
 `$ sudo pacman -Sy code`
 
-### Add extensions (optional)
-
-| name    | author     |description|
-|--------:|-----------:|----------:|
-| GitLens |Eric Amodio | we can see the author of the line on our code (only works with git project).|
-| Auto Close Tag | Jun Han |  close automatically your html tag |
-| Auto Rename Tag | Jun Han |  rename automatically the pair tag |
-
-Open the Extensions tab on the left of Code or use key shotcut: CTRL+SHIFT+X.
-On the search bar, write `GitLens` you have can see kind of extensions, click on on the right bottom the install button of GitLens — Git supercharged. 
-
 # Setup IDE for VueJS
 
-| name    | author     |description|
-|--------:|-----------:|----------:|
-| Vue VScode Snippets |sarah.drasner | add commands to create easier the code of vueJS, read the page of the extension for more informations |
-| Vue docs | maksim titiaiev | add docs of vueJS in Code. **Read the settings section of extension to change the langage ru to en**|
+| Name    | Author     | Description |
+|--------:|-----------:|------------:|
+| Vue VScode Snippets | sarah.drasner | Add commands to create easier the code of vueJS, read the page of the extension for more informations |
+| Vue docs | maksim titiaiev | Add docs of vueJS in Code. **Read the settings section of extension to change the langage ru to en**|
 
+Open the Extensions tab on the left of Code or use key shotcut: CTRL+SHIFT+X.
+On the search bar, write `Vue docs` you have can see kind of extensions, click on on the right bottom the install button of Vue docs. 
 
+### More extensions (optional)
+
+| Name    | Author     | Description |
+|--------:|-----------:|------------:|
+| GitLens |Eric Amodio | We can see the author of the line on our code (only works with git project).|
+| Auto Close Tag | Jun Han |  close automatically your html tag |
+| Auto Rename Tag | Jun Han |  Rename automatically the pair tag |
