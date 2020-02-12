@@ -1,25 +1,6 @@
 ## Graphical strucure of DOM
 
-![alt text](images/dom.png)
-
-The site is composed as follows :
-
-```
-Element grouping all content
-    Header of the page (framed in black)
-        A hidden logo in desktop format on the left
-        The different menu items (in green)
-    Content of the page (in red)
-        Content header (blue)
-            Text to describe the site (in green)
-                The site description logo and text (in red)
-            A control container (in green)
-                Controls to filter hotels (in blue)
-        Previous research area (green)
-            Text describing the content of the bottom (in blue)
-            Container from previous searches (in blue)
-                One of the previous searches (in red)
-```
+![alt text](images/graphic_dom.png)
 
 ## Element of DOM
 
