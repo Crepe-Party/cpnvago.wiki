@@ -86,7 +86,9 @@ Open a web browser on another machine and type the ip address or the domain name
 
 Install git
 
+```bash
 sudo apt install git
+```
 
 # Source
 
