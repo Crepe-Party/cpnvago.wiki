@@ -27,15 +27,15 @@ Element grouping all content
 
 1 Header containing
   - The connection button
-  - A drop-down list for the menu
+  - A button with list of menu
   - A drop-down list for currency selection
-  - A drop-down list for language selection
+  - A button with list for language selection
 
 2 Search options
   - A text field for the hotel location
   - A date type input for the date of arrival at the hotel
   - A date input type for the hotel departure date
-  - A drop-down list for the selection of the type of room
+  - A button for the selection of the type of room
 
 3 The button to perform a search
 
