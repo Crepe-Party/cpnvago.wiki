@@ -1,6 +1,6 @@
 ## Graphical strucure of DOM
 
-![alt text](imgs/dom.png)
+![alt text](/images/dom.png)
 
 The site is composed as follows :
 
@@ -23,7 +23,7 @@ Element grouping all content
 
 ## Element of DOM
 
-![alt text](imgs/element.png)
+![alt text](/images/element.png)
 
 1 Header containing
   - The connection button
@@ -46,14 +46,14 @@ Element grouping all content
 The measured widths were carried out on a 1920px wide screen and firefox developer for the browser
 
 1st change when the window reaches a width of 980px
-![alt text](imgs/responsive1.png)
+![alt text](/images/responsive1.png)
 
 - The logo in the center disappears and the one in the top left appears
 - The menu at the top left switches to compact mode
 - The search button compacts to leave only the icon
 
 2nd change when the window reaches a width of 568px
-![alt text](imgs/responsive2.png)
+![alt text](/images/responsive2.png)
 
 - The elements of the search options are separated on several lines
 - The button takes up the entire width, the icon disappears to make room for text
