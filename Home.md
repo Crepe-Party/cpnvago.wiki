@@ -5,6 +5,6 @@ We use Framework VueJS to reproduce Trivago ❤.
 Summary
 
 * Analysis
-    * [IDE](IDE-Preference)
+    * [IDE](analysis/IDE-Preference.md)
     * [Framework](VueLibrary)
     * [Analyse DOM](Analyse_DOM)
