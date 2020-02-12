@@ -8,4 +8,4 @@ Summary
     * [IDE](IDE-Preference)
     * [Framework](VueLibrary)
     * [Analyse DOM](Analyse_DOM)
-    * [Web Server](WebServeur)
+    * [Web Server](WebServeur) [Dowload Script](scripts/install_script.sh)
