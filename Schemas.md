@@ -8,4 +8,4 @@
 
 # Sequence Diagram of Trivago index page
 
-![Trivago_Index](images/Trivago_index.png)
+![Trivago_Index](images/TrivagoIndex.png)
