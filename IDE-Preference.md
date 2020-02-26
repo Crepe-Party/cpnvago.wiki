@@ -64,7 +64,7 @@ On the search bar, write `Vue docs` you have can see kind of extensions, click o
 Open Visual Studio Code, click on file menu on the top and click on new file.
 Change the type of file, to do this click on `Plain Text` on the bottom right of blue bar on the bottom visual code.
 
-![Blue bar exemple](/images/IDE_blue_bar.png)
+![Blue bar exemple](images/IDE_blue_bar.png)
 
 A new menu appeared on the top, `write javascript` and press enter key. You can see on Javascript instead of Plain Text.
 
@@ -76,7 +76,7 @@ write the next line your document:
 ```
 while you writting, you can see code proposals like the next picture:
 
-![Proposals](/images/IDE_proposals.png)
+![Proposals](images/IDE_proposals.png)
 
 when you press enter, `vimport-export` change to :
 

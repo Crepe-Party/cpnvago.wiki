@@ -1,1 +1,1 @@
-modify by Diogo Vieira, Nicolas Maître, Florian Bergmann and Killian Viquerat
+Modified by Diogo Vieira, Nicolas Maitre, Florian Bergmann and Killian Viquerat

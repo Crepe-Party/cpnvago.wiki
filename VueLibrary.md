@@ -1,5 +1,4 @@
 # Vue
-_The framework installation is found below this section_
 
 ## Prerequisits
 Install npm:
