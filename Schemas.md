@@ -1,5 +1,8 @@
+# Architecture Dependencies
+
+![Architecture](images/Architecture_Dependencies.png)
+
 # Software Dependencies
 
-![software](images/Software_Dependencies.png)
+![Software](images/Software_Dependencies.png)
 
-# Architecture Dependencies
