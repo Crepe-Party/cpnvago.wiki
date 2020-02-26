@@ -21,6 +21,8 @@ Vue-cli is a tool that adds the `vue` command in you path and allows the rapid c
 
 5. Lauch `npm run build` to build for production
 
+Congratulations, you can now develop on the vue framework!
+
 ## Library installation
 The vue library is a simple way to start out developpment in vue if you don't want to use the full framework.
 
@@ -33,3 +35,20 @@ The vue library is a simple way to start out developpment in vue if you don't wa
 </head>
 ```
 Congratulations, you just installed the vue library in your web application!
+
+## Dev Tools
+you can download the optional dev tools for vue js here:
+https://github.com/vuejs/vue-devtools#installation
+
+# Router
+The router allows you to display different pages without reloading the whole website.
+
+## Installation
+First, install the module:
+`npm install vue-router`
+
+Then import it in the main js file `main.js`:
+```javascript
+import VueRouter from 'vue-router'
+Vue.use(VueRouter);
+```
