@@ -1,22 +1,21 @@
 # IDE Preference
 
-Visual Code
+Visual Studio Code
 
 # Why this IDE?
 
-We had two IDE solution: PHPStorm or Visual Code
+We had two IDE solution: PHPStorm or Visual Studio Code
 
-Visual code is a free multi-platform IDE. We have possibility to add extensions to add new functionalities or make our user experience easier with the application. we can easier modify the type of shell of the terminal of the application.
+|             | **Advantage** | **Withdraw** |
+|------------:|----------:|---------:|
+| **Visual Studio Code** | Easy to use, It's a free, multi-platform, modular IDE (modules), It's light, we can choose to use one specific terminal out of all our installed terminals | We have to install a debugger for specific languages, we must install modules to have html autocompletion, find the right extension on the large number of extensions available |
+| **PHPStorm**    | Professional IDE for PHP and Web Developers, best multi-platform IDE for PHP, it basically has a good debugger, do not requires plugins to have html autocompletion| It's a paid product, PHPStorm requires to configure the php version to use, less modular than vscode (far less plugins, far less support), the terminal of PHPStorm doesn't work well because it uses the Windows CMD by default so the autocompletion is pretty much unusable and it's not user friendly to change. |
 
-The IDE is compatible with kind of languages and each language we can add extensions to modify our experience.
-
-PHPStorm is a good multi-patform IDE, but it's a paid product. It's not easy to start with, because we have to configure it to use php and we have to specify settings to execute project. The termial of PHPStorm is very not userfriendly, we can't choose default terminal and autocompletion not workink correctly with it.
-
-In additional, PHPStorm is more oriented for php and html. So Visual Code has extensions to optimize interaction with VueJS what we need most.
+We choosed VSCode because our project only requires vueJS modules, as written above it's light and didn't require to install more than 2 modules to help to use vueJS. We can add modules alongside another for a better comfort, but they are not necessary for the proper functioning of the framework
 
 # Standard IDE setup
 
-To download [Visual Code](https://code.visualstudio.com/download)
+To download [Visual Studio Code](https://code.visualstudio.com/download)
 
 ## On Windows
 
@@ -28,7 +27,7 @@ We install `user version` because we doesn't require administrator privileges to
 
 On installer, you can click next unltil to `Select Additional Tasks` and tick all checkbox of Other section.
 
-Visual code are ready to use!
+Visual Studio Code are ready to use!
 
 ## On Linux
 
@@ -62,7 +61,7 @@ On the search bar, write `Vue docs` you have can see kind of extensions, click o
 # Verify extensions integration
 
 Open Visual Studio Code, click on file menu on the top and click on new file.
-Change the type of file, to do this click on `Plain Text` on the bottom right of blue bar on the bottom visual code.
+Change the type of file, to do this click on `Plain Text` on the bottom right of blue bar on the bottom Visual Studio Code.
 
 ![Blue bar exemple](images/IDE_blue_bar.png)
 
@@ -94,7 +93,7 @@ If doesn't work, uninstall extension and re-install it.
 
 To test the extention `vue docs`,
 
-1. Click on keys : ctrl+p
-2. Write `> open vue docs` and press enter key
+1. Click on keys : F1
+2. Write `open vue docs` and press enter key
 3. Choose section what do you want see or re-press enter key
 3. A web page is visible on VSCode
