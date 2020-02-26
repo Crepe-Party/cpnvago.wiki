@@ -6,3 +6,6 @@
 
 ![Software](images/Software_Dependencies.png)
 
+# Sequence Diagram of Trivago index page
+
+![Trivago Index](images/Trivago_index.png)
