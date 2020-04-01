@@ -89,6 +89,9 @@ Install git
 ```bash
 sudo apt install git
 ```
+# Deployement de l'application
+
+Utiliser le script deploy.sh pour deployer l'application sur le serveur.
 
 # Source
 
