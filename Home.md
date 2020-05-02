@@ -10,3 +10,4 @@ Summary
     * [Analyse DOM](Analyse_DOM)
     * [Web Server](WebServeur): [Dowload Script](scripts/install_script.sh), [Dowload Deploy Script](scripts/install_script.sh)
     * [Schemas](Schemas)
+    * [Why we use JSON-server](why-to-use-API-with-Json-server)
