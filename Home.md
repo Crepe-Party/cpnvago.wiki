@@ -8,5 +8,6 @@ Summary
     * [IDE](IDE-Preference)
     * [Framework](VueLibrary)
     * [Analyse DOM](Analyse_DOM)
-    * [Web Server](WebServeur) [Dowload Script](scripts/install_script.sh) [Dowload Deploy Script](scripts/install_script.sh)
+    * [Web Server](WebServeur): [Dowload Script](scripts/install_script.sh), [Dowload Deploy Script](scripts/install_script.sh)
     * [Schemas](Schemas)
+    * [Why we use JSON-server](Why-we-use-JSON-server)
