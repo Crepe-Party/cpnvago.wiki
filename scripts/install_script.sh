@@ -8,7 +8,8 @@ path="/var/www/trivago"
 sudo apt update
 sudo apt-get install nginx -y
 sudo apt install git -y
-sudo mkdir $path
+sudo apt install nodejs -y
+sudo mkdir $paths
 sudo chown -R $user:$user $path
 sudo echo "<p>Welcome to trivago</p>" > "$path"/index.html
 sudo cat > /etc/nginx/sites-available/trivago <<EOS

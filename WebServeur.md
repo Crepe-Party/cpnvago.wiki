@@ -78,8 +78,9 @@ sudo nginx -t
 ```
 Restart Nginx
 
+```bash
 sudo systemctl restart nginx
-
+```
 Open a web browser on another machine and type the ip address or the domain name. If the html content show up on your browser everything is working.
 
 # Installation Git
@@ -91,7 +92,50 @@ sudo apt install git
 ```
 # Deployement de l'application
 
-Utiliser le script deploy.sh pour deployer l'application sur le serveur.
+Use the deploy.sh script on the server to deploy the application automatically.
+
+If you want to deploy it manually you have to:
+
+Go to the /tmp folder
+
+```bash
+cd /tmp/
+```
+Remove if it there the cpnvago folder
+
+```bash
+sudo rm -rf cpnvago
+```
+Clone the project
+
+```bash
+git clone git@github.com:Crepe-Party/cpnvago.git
+```
+Go into the folder
+
+```bash
+cd cpnvago
+```
+Run npm i to  install the dependancies
+
+```bash
+npm i
+```
+Build the application
+
+```bash
+npm run build
+```
+Delete the actual folder for the application
+
+```bash
+sudo rm -r /var/www/trivago/*
+```
+Move the dist folder of the project to were was the folder than we just deleted
+
+```bash
+sudo mv -fv /tmp/cpnvago/dist/* /var/www/trivago/
+```
 
 # Source
 
