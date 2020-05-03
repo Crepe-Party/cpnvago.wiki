@@ -11,3 +11,4 @@ Summary
     * [Web Server](WebServeur): [Dowload Script](scripts/install_script.sh), [Dowload Deploy Script](scripts/install_script.sh)
     * [Schemas](Schemas)
     * [Why we use JSON-server](Why-we-use-JSON-server)
+    * [Our choices on code](Our-choices-on-code)
